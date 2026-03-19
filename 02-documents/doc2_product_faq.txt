@@ -1,0 +1,22 @@
+Acme Corp — Product FAQ: AcmeAnalytics Platform
+
+What is AcmeAnalytics?
+AcmeAnalytics is a real-time data analytics platform designed for small to medium businesses. It connects to your existing data sources (databases, spreadsheets, APIs) and provides dashboards, reports, and alerts without requiring any coding knowledge.
+
+What data sources does AcmeAnalytics support?
+AcmeAnalytics currently supports PostgreSQL, MySQL, SQLite, Google Sheets, Microsoft Excel, and REST APIs. MongoDB support is planned for Q2 2026. Each workspace can connect up to 10 data sources on the Standard plan and unlimited sources on the Enterprise plan.
+
+How much does AcmeAnalytics cost?
+The Free tier supports 1 user, 2 data sources, and 5 dashboards. The Standard plan costs $49 per user per month and includes up to 10 data sources and unlimited dashboards. The Enterprise plan costs $149 per user per month and adds SSO, audit logs, custom branding, and a dedicated support manager. Annual billing gives a 20% discount on all paid plans.
+
+What are the system requirements?
+AcmeAnalytics is a cloud-hosted SaaS product — no installation required. It works in any modern browser (Chrome, Firefox, Safari, Edge). For the self-hosted Enterprise option, you need a Linux server with at least 4 CPU cores, 16GB RAM, and 100GB storage.
+
+How does data security work?
+All data is encrypted in transit (TLS 1.3) and at rest (AES-256). AcmeAnalytics is SOC 2 Type II certified. Data is stored in AWS us-east-1 by default, with EU hosting (eu-west-1) available on Enterprise plans. We perform daily backups with 30-day retention. Role-based access control (RBAC) is available on all paid plans.
+
+What support is available?
+Free tier users have access to documentation and community forums. Standard plan includes email support with 24-hour response time. Enterprise plan includes priority support with 4-hour response time, a dedicated Slack channel, and quarterly business reviews.
+
+Does AcmeAnalytics have an API?
+Yes. AcmeAnalytics provides a RESTful API for all paid plans. The API supports reading dashboard data, managing data sources, creating alerts, and exporting reports. API rate limits are 100 requests per minute on Standard and 1000 requests per minute on Enterprise. Full API documentation is available at docs.acmeanalytics.example.com.
